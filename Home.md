@@ -45,5 +45,8 @@ Splunk is a powerful platform for searching, monitoring, and analyzing machine-g
 ## 5.
 ![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/2539698e-c253-4074-9cd8-7c478f636ee2)
 
+![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/8c692a27-c7cc-4af5-9ebb-294b35e4f0f7)
+
+
 
 
