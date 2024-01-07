@@ -54,7 +54,7 @@ Splunk is a powerful platform for searching, monitoring, and analyzing machine-g
 ## 3.Now Configure with 2 parameters to enable the usage. 
 ![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/d20fe4b0-b568-4c0f-bc07-1e81ff64f579)
 
-## 4.Restart and monitor 
+## 4.Command to restart and monitor 
 ![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/2539698e-c253-4074-9cd8-7c478f636ee2)
 
 ![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/8c692a27-c7cc-4af5-9ebb-294b35e4f0f7)
