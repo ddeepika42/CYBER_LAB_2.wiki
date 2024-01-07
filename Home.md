@@ -60,6 +60,8 @@ Splunk is a powerful platform for searching, monitoring, and analyzing machine-g
 ![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/8c692a27-c7cc-4af5-9ebb-294b35e4f0f7)
 
 After Installing setup with Username and Password in Splunk Enterprise, the installed splunk in the linux open and view.
+![image](https://github.com/ddeepika42/CYBER_LAB_2/assets/59677495/d4b0c6be-abb7-4a1f-9ded-87cc8ea1f2d3)
+
 
 
 
